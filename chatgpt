@@ -1,0 +1,8 @@
+# ChatGPT 专用规则
+DOMAIN-SUFFIX,openai.com,台湾节点
+DOMAIN-SUFFIX,chat.openai.com,台湾节点
+DOMAIN-SUFFIX,auth0.openai.com,台湾节点
+DOMAIN-SUFFIX,oaistatic.com,台湾节点
+DOMAIN-SUFFIX,oaiusercontent.com,台湾节点
+DOMAIN-SUFFIX,sora.com,台湾节点
+DOMAIN-KEYWORD,chatgpt,台湾节点
